@@ -217,6 +217,24 @@ pre, code {
   .added-work .author { display: inline-block; }
   sup.corr { color: #8b0000; font-size: .85em; line-height: 0; vertical-align: super; font-weight: bold; }
   .author-key { font-size: .92em; margin: .6em 0; color: #444; }
+#WangAccess18 {position:relative}
+#WangAccess18 > p {padding-right:11em}
+#access-errata {scroll-margin-top:9em}
+#access-errata summary {
+  position:absolute; top:.75em; right:.8em; cursor:pointer;
+  display:flex; align-items:center; gap:.55em; list-style:none;
+  padding:.35em .7em; color:#043d98; background:#fff;
+  border:1px solid #b9cbe1; border-radius:6px; font:inherit;
+}
+#access-errata summary::-webkit-details-marker {display:none}
+#access-errata summary::after {content:"+"; font-size:1.2em; line-height:1}
+#access-errata[open] summary::after {content:"−"}
+#access-errata summary:hover, #access-errata[open] summary {background:#f0f5fb}
+#access-errata summary:focus-visible {outline:2px solid #043d98;outline-offset:2px}
+@media (max-width:600px) {
+  #WangAccess18 > p {padding-right:0}
+  #access-errata summary {position:static;width:fit-content;margin:.4em 0 0 auto}
+}
 </style>
 
 <script type="text/javascript" async="" src="./utils/ga.js.download"></script><script type="text/javascript" async="" src="./utils/ga.js(1).download"></script><script type="text/javascript">
@@ -294,7 +312,7 @@ if(targetObj.style.display!="none"){
   <p>&nbsp;</p>
   <p>I earned my BS and PhD in computer science at Peking University. I then spent three years as a postdoctoral researcher in the Department of Engineering Science at the University of Oxford, studying neurodegenerative diseases. I returned to Peking University in 2022.</p>
   <p>&nbsp;</p>
-  <p>I trained in Go at the Chinese Chess Academy from the age of five to fourteen.</p>
+  <p>I received professional training in Go at the Chinese Chess Academy from age five to fourteen.</p>
   <!--I also have the great pleasure to work closely with <a href="http://ydwen.github.io/">Yandong Wen</a>, <a href="http://www.contrib.andrew.cmu.edu/~yzhiding/">Zhiding Yu</a>, <a href="https://sites.google.com/site/daibohr/">Bo Dai</a>, <a href="https://scholar.google.com/citations?user=I1IiJCAAAAAJ&hl=en">Zhen Liu</a>, <a href="http://people.ece.umn.edu/~lixx1661/">Xingguo Li</a>, <a href="http://www.prism.gatech.edu/~zchen451/">Zhehui Chen</a>, <a href="http://www2.isye.gatech.edu/~tzhao80/">Tuo Zhao</a>, <a href="http://rehg.org/">Jim Rehg</a>, and <a href="https://www.cc.gatech.edu/~lsong/">Le Song</a>.-->
   <!--<p>&nbsp;</p>-->
   <!--<p>"Everything should be made as simple as possible, but not simpler."</p>-->
@@ -308,7 +326,6 @@ if(targetObj.style.display!="none"){
   <div class="section">
     <h2 id="confpapers2">Publications</h2>
     <p><a href="#pub-2026">2026</a> &nbsp; <a href="#pub-2025">2025</a> &nbsp; <a href="#pub-2024">2024</a> &nbsp; <a href="#pub-2023">2023</a> &nbsp; <a href="#pub-2022">2022</a> &nbsp; <a href="#pub-2020">2020</a> &nbsp; <a href="#pub-2019">2019</a> &nbsp; <a href="#pub-2018">2018</a> &nbsp; <a href="#pub-2017">2017</a> &nbsp; <a href="#pub-2016">2016</a> &nbsp; <a href="#pub-2015">2015</a></p>
-    <p><a href="#access-errata">Author’s errata for Beyond Knowledge Distillation (IEEE Access, 2018)</a></p>
     <p><a href="https://scholar.google.com/citations?hl=en&amp;user=vI5h3eAAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a> &nbsp; <a href="https://orcid.org/0000-0002-9464-4426">ORCID</a> &nbsp; <a href="https://dblp.org/pid/166/6003.html">DBLP</a></p>
     <p class="author-key"><sup class="corr">*</sup> Corresponding author (where identified)</p>
     <h3 id="pub-2026">2026</h3>
@@ -317,7 +334,6 @@ if(targetObj.style.display!="none"){
     <div class="paper added-work"><p><a href="https://doi.org/10.1038/s41467-026-73238-2">A generalist precision medication framework using temporal causal inference based on treatment-free physiological profiles</a><br><span class="byline"><span class="author">Zizhen Deng</span>, <span class="author">Wei Wu</span>, <span class="author">Chi Zhang</span>, <span class="author">Xitong Zhao</span>, <span class="author">Minghao Pu</span>, <span class="author">Yanbin Bu</span>, <span class="author">Yanfeng Liao</span>, <span class="author">Changguan Wang</span>, <span class="author">Jiarui Yang<sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span>, <span class="author">Yanni Wang<sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span>, <span class="author"><strong><u>Jinzhuo Wang</u></strong><sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span></span><br><em style="color:darkred">Nature Communications</em></p></div>
     <div class="paper added-work"><p><a href="https://doi.org/10.1016/j.crmeth.2026.101696">A virtual-cell engine for dissecting dynamic gene regulatory network and in silico perturbation</a><br><span class="byline"><span class="author">Rui Peng</span>, <span class="author">Yuanxu Gao</span>, <span class="author">Yihan Chen</span>, <span class="author"><strong><u>Jinzhuo Wang</u></strong><sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span></span><br><em style="color:darkred">Cell Reports Methods</em></p></div>
     <div class="paper added-work"><p><a href="https://doi.org/10.1016/j.crmeth.2026.101459">A generative framework for predicting cellular morphological and transcriptomic perturbation responses</a><br><span class="byline"><span class="author">Rui Peng</span>, <span class="author">Ziru Liu</span>, <span class="author">Yuanxu Gao</span>, <span class="author"><strong><u>Jinzhuo Wang</u></strong><sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span></span><br><em style="color:darkred">Cell Reports Methods</em></p></div>
-    <div class="paper added-work"><p><a href="https://doi.org/10.1177/19373341261466921">A Universal Model to Align Heterochrony of Chondrogenesis Across Species</a><br><span class="byline"><span class="author">Xinyi Liu</span>, <span class="author">Jiaxuan Zheng</span>, <span class="author">Boon Chin Heng</span>, <span class="author"><strong><u>Jinzhuo Wang</u></strong></span>, <span class="author">Zigang Ge<sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span></span><br><em style="color:darkred">Tissue Engineering Part A</em></p></div>
     <div class="paper added-work"><p><a href="https://doi.org/10.1038/s41746-026-02962-2">MultiMed-RAG: leveraging multi-source knowledge and agent collaboration for medical tasks</a><br><span class="byline"><span class="author">Yuxing Lu</span>, <span class="author">Sin Yee Goi</span>, <span class="author">Xukai Zhao</span>, <span class="author">J. Ben Tamo</span>, <span class="author">Wenqi Shi</span>, <span class="author">Micky C. Nnamdi</span>, <span class="author">May D. Wang</span>, <span class="author"><strong><u>Jinzhuo Wang</u></strong><sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span></span><br><em style="color:darkred">npj Digital Medicine</em></p></div>
     <div class="paper added-work"><p><a href="https://aclanthology.org/2026.acl-long.1506/">MetaBench: A Multi-task Benchmark for Assessing LLMs in Metabolomics</a><br><span class="byline"><span class="author">Yuxing Lu</span>, <span class="author">Xukai Zhao</span>, <span class="author">J. Ben Tamo</span>, <span class="author">Micky C. Nnamdi</span>, <span class="author">Rui Peng</span>, <span class="author">Shuang Zeng</span>, <span class="author">Xingyu Hu</span>, <span class="author"><strong><u>Jinzhuo Wang</u></strong><sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span>, <span class="author">May D. Wang<sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span></span><br><em style="color:darkred">ACL</em></p></div>
     <div class="paper added-work"><p><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_TRIDENT_A_Trimodal_Cascade_Generative_Framework_for_Drug_and_RNA-Conditioned_CVPR_2026_paper.pdf">TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis</a><br><span class="byline"><span class="author">Rui Peng</span>, <span class="author">Ziru Liu</span>, <span class="author">Lingyuan Ye</span>, <span class="author">Yuxing Lu</span>, <span class="author">Boxin Shi<sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span>, <span class="author"><strong><u>Jinzhuo Wang</u></strong><sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup></span></span><br><em style="color:darkred">CVPR</em></p></div>
@@ -450,7 +466,9 @@ if(targetObj.style.display!="none"){
       <u>Jinzhuo Wang</u>, Wenmin Wang, Wen Gao</p>
       <p><em><font color="DarkRed">IEEE Access</font></em></p>
       <p><a href="./papers/WangAccess18.pdf">pdf</a>&nbsp;|&nbsp;<a href="https://doi.org/10.1109/ACCESS.2018.2854918">DOI</a>&nbsp;|&nbsp;<a shape="rect" href="javascript:togglebib(&#39;WangAccess18&#39;)" class="togglebib">bib</a></p>
-      <aside id="access-errata" style="border-left:3px solid darkred;padding:0 1em;margin:1em 0;line-height:1.5">
+      <details id="access-errata">
+        <summary>Author’s errata</summary>
+        <aside style="border-left:3px solid darkred;padding:0 1em;margin:1em 0;line-height:1.5">
         <h3 style="color:darkred">Author’s errata · IEEE Access (2018)</h3>
         <p>As first author of <em>Beyond Knowledge Distillation: Collaborative Learning for Bidirectional Model Assistance</em>, I would like to correct the following points and clarify the limits of the reported results.</p>
         <p><strong>Table 2, STL-10.</strong> The accuracy of MobileNet trained independently was 72.39%, as reported in Table 4. I mistakenly entered the error rate (27.61%) in the accuracy column. Collaborative learning achieved 74.76% accuracy. The gain was therefore <strong>2.37 percentage points</strong>, not 47.15. The direction of the improvement is unchanged.</p>
@@ -460,7 +478,21 @@ if(targetObj.style.display!="none"){
         <p><strong>Figures 4, 5 and 8.</strong> Some segments of the training curves are unusually similar. I have been unable to locate the original training logs and plotting files, so I cannot establish the cause. These plots do not establish an exact convergence advantage or show that a particular training schedule is optimal.</p>
         <p><strong>Figure 6.</strong> The paper does not define the error bars. They should not be interpreted as evidence of statistical significance.</p>
         <p>Jinzhuo Wang · First author</p>
-      </aside>
+        </aside>
+      </details>
+      <script>
+      (function () {
+        const panel = document.getElementById('access-errata');
+        function showErrata() {
+          if (location.hash === '#access-errata') {
+            panel.open = true;
+            document.getElementById('WangAccess18').scrollIntoView({block:'start'});
+          }
+        }
+        window.addEventListener('hashchange', showErrata);
+        window.addEventListener('DOMContentLoaded', showErrata);
+      })();
+      </script>
       <pre xml:space="preserve" style="display: none;">  @article{wang2018beyond,
 		  title={Beyond Knowledge Distillation: Collaborative Learning for Bidirectional Model Assistance},
 		  author={Wang, Jinzhuo and Wang, Wenmin and Gao, Wen},
@@ -693,7 +725,7 @@ if(targetObj.style.display!="none"){
 </div>
 </div>
 -->
-Last updated on 1st June 2020.
+Last updated on 31st December 2026.
 
 <!--
 
